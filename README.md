@@ -10,7 +10,7 @@
 
 설치 없이 브라우저에서 바로 플레이할 수 있습니다. (모바일 권장)
 
-**[월급 디펜스 베타 플레이하기](https://muse.ai/s/weolgeub-dipenseu-teseuteo-xzt7betxqxhxpaj/hnQCNh49zGf-TMvLpKnnFvQ5dICWc-l_WAacYpudWTA)**
+**[월급 디펜스 베타 플레이하기](https://wolgeubdefense-dist.vercel.app/)**
 
 - 현재 버전: 베타 0.9.3
 - 기록은 서버로 전송되지 않고 플레이어 기기에만 저장됩니다.
