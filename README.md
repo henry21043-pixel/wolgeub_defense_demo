@@ -15,7 +15,6 @@
 **[월급 디펜스 베타 플레이하기](https://wolgeubdefense-dist.vercel.app/)**
 
 - 현재 버전: 베타 0.24.1
-- 안드로이드 APK: [다운로드 페이지](https://wolgeubdefense-dist.vercel.app/download.html)
 - 기록은 서버로 전송되지 않고 플레이어 기기에만 저장됩니다.
 
 ## 스크린샷
